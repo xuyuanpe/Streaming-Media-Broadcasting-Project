@@ -23,7 +23,3 @@ else
 	@echo "❌ 参数缺失！正确命令：make push msg=\"你的提交说明\""
 endif
 
-# 附加：一键拉取远端代码
-pull:
-	git pull $(BRANCH)
-	@echo "✅ 拉取远端代码完毕"
